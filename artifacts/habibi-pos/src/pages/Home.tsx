@@ -6,7 +6,7 @@ import { Features } from '@/components/sections/Features';
 import { Statistics } from '@/components/sections/Statistics';
 import { HowItWorks } from '@/components/sections/HowItWorks';
 import { Testimonials } from '@/components/sections/Testimonials';
-import { Pricing } from '@/components/sections/Pricing';
+import { Integrations } from '@/components/sections/Integrations';
 import { Contact } from '@/components/sections/Contact';
 import { Footer } from '@/components/layout/Footer';
 import { FloatingWhatsApp } from '@/components/layout/FloatingWhatsApp';
@@ -22,7 +22,7 @@ export default function Home() {
         <Statistics />
         <HowItWorks />
         <Testimonials />
-        <Pricing />
+        <Integrations />
         <Contact />
       </main>
       <Footer />
