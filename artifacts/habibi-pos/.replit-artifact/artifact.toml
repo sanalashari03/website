@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "HabibiPOS"
+version = "1.0.0"
+id = "artifacts/habibi-pos"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 21847
+
+[services.development]
+run = "pnpm --filter @workspace/habibi-pos run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/habibi-pos", "run", "build" ]
+publicDir = "artifacts/habibi-pos/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "21847"
+BASE_PATH = "/"

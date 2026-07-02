@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "wdvfEYT8fGhELxTvAO0Ls"
+uri = "file://artifacts/habibi-pos/src/assets/avatar-1.png"
+type = "image"
+title = "Professional headshot 1"
+
+[[generated]]
+id = "Jbhv8DWQz89WEahJNvI-w"
+uri = "file://artifacts/habibi-pos/src/assets/avatar-2.png"
+type = "image"
+title = "Professional headshot 2"
+
+[[generated]]
+id = "Vjp0Rj6_pTY8GH71aWBwo"
+uri = "file://artifacts/habibi-pos/src/assets/avatar-3.png"
+type = "image"
+title = "Professional headshot 3"
